@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --aurora: #9043F2;
+  --aurora-dark: #050022;
+}
+
+body {
+  background: #0a0a0f;
+  color: #f0f0f0;
+  font-family: 'Inter', sans-serif;
+}
+
+.glow {
+  box-shadow: 0 0 20px rgba(144, 67, 242, 0.3);
+}
+
+.pulse-recording {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.step-active {
+  background: linear-gradient(135deg, rgba(144, 67, 242, 0.2), rgba(144, 67, 242, 0.05));
+  border-color: #9043F2;
+}
